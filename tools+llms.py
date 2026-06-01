@@ -1,21 +1,3 @@
-# import requests
-# def get_weather(city):
-#     api_key="4d69205f94fe65b45670c737a0b8fb4d"
-#     url=f"http://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=metric"
-#     response=requests.get(url)
-#     data=response.json()
-#     temp=data["main"]["temp"]  #main has the quantitative values likr temp & humidity etc 
-#     condition=data["weather"][0]["main"]  #weather is the qualitative like haze or rain etc 
-#     desc=data["weather"][0]["description"]
-#     humidity=data["main"]["humidity"]
-    
-#     return f"{city} weather is : {condition}, {temp}C, humidity:{humidity}%  "
-
-
-   
-    
-# print(get_weather("tangi") ) 
-
 
 #__agent___
 from dotenv import load_dotenv
